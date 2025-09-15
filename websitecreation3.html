@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Required meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Bootstrap 5.0.2 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+  <title>Bookstore Website</title>
+</head>
+
+<body>
+
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand text-warning" href="#">Book Haven</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- intro -->
+  <section class="section-intro text-center py-5 bg-light">
+    <header>
+      <h1 class="display-4">Welcome to Book Haven</h1>
+      <p class="lead">Your gateway to endless stories and knowledge</p>
+    </header>
+    <div class="mt-4">
+      <a class="btn btn-warning btn-lg" href="#shop">Browse Books</a>
+    </div>
+  </section>
+
+  <!-- about -->
+  <section id="about" class="about-section container py-5">
+    <article>
+      <h3>Why choose Book Haven?</h3>
+      <p>
+        Discover a wide collection of books across all genres — from timeless classics to the latest bestsellers.
+        Whether you’re a student, a researcher, or a casual reader, we have something special for you.
+      </p>
+    </article>
+  </section>
+
+  <!-- carousel section -->
+  <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="/images/book1.jpg" class="d-block w-100" alt="Books">
+      </div>
+      <div class="carousel-item">
+        <img src="/images/book2.jpg" class="d-block w-100" alt="Books">
+      </div>
+      <div class="carousel-item">
+        <img src="/images/book3.jpg" class="d-block w-100" alt="Books">
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+
+  <!-- inquiry form & info -->
+  <div class="container my-5">
+    <div class="row g-4">
+      <!-- form -->
+      <div class="col-md-4">
+        <h3>Request a Book</h3>
+        <form>
+          <p>Looking for a book? Leave your details, and we'll get back to you.</p>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Enter your name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Enter your email">
+          </div>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Book title or author">
+          </div>
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+
+      <!-- opening time -->
+      <div class="col-md-4">
+        <h3>Store Hours</h3>
+        <p>
+          <span>Monday—Thursday: 09:00 — 21:00</span><br>
+          <span>Friday—Saturday: 09:00 — 22:00</span><br>
+          <span>Sunday: 10:00 — 18:00</span>
+        </p>
+      </div>
+
+      <!-- contact -->
+      <div class="col-md-4">
+        <h3>Contact</h3>
+        <p>
+          <span>+1 234-567-890</span><br>
+          <span>123 Book Street</span><br>
+          <span>New York, NY 10001</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.0.2 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+</body>
+</html>

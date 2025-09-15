@@ -1,0 +1,51 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>bank app</h1>
+    <p>Welcome to the bank app. Please enter your details below:</p>
+    <form>
+        <div>
+            <label for="name">Name:</label>
+            <input type="text" id="name" required />
+        </div>
+        <div>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required />
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" id="password" required />
+        </div>
+        <button type="submit">Submit</button>
+    </form>
+    <footer>
+        <p>&copy; 2024 Bank App. All rights reserved.</p>
+    </footer>
+    <div id="message" class="text-info fw-bold container" >
+        <div class="row">
+            <label id="message" class="text-info fw-bold">
+
+                Enter Transaction Amount
+            </label>
+            <input
+                type="number"
+                id="amount"
+                class="form-control"
+                />
+    </div>
+    <div class="row button">
+        <button id="credit" class="btn btn-success">Credit</button>
+        <button id="debit" class="btn btn-danger">Debit</button>
+   
+    </div>
+    <div class="row">
+        <label class="fw-bold">
+            Your Account Balance is : Rs. <span id="balance">0</span>
+        </label>
+    </div>  
+</body>
+</html>
